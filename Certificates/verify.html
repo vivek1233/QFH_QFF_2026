@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Verify Certificate - IBM Qiskit Fall Fest 2026</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#e9e4f5;color:#1a0533;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+.card{background:#fff;max-width:480px;width:100%;border-radius:16px;border-top:6px solid #5A3FA0;padding:28px;box-shadow:0 6px 28px rgba(45,27,105,.25);text-align:center}
+h1{font-size:15px;color:#5A3FA0;letter-spacing:.08em;text-transform:uppercase}
+.status{margin:18px 0 6px;font-size:22px;font-weight:800}
+.ok{color:#1a7f37}.bad{color:#c0392b}
+.name{font-family:Georgia,serif;font-style:italic;font-size:28px;color:#2D1B69;margin:10px 0}
+dl{text-align:left;margin-top:16px;font-size:14px}
+dt{color:#6b5f8f;font-size:11px;text-transform:uppercase;letter-spacing:.08em;margin-top:10px}
+dd{font-weight:600}
+.foot{margin-top:20px;font-size:11px;color:#6b5f8f}
+.chk{margin-top:18px;padding-top:14px;border-top:1px solid #e5e0f3;font-size:13px;text-align:left}
+.chk input{margin-top:6px;font-size:12px;max-width:100%}
+#fileres{margin-top:8px;font-weight:700}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>IBM Qiskit Fall Fest 2026 &mdash; Certificate Verification</h1>
+  <div class="status" id="status">Checking&hellip;</div>
+  <div id="result"></div>
+  <div class="chk" id="chk" style="display:none">
+    Have the PDF? Select it to confirm it is the original, unaltered file.<br/>
+    <input type="file" id="pdf" accept="application/pdf"/>
+    <div id="fileres"></div>
+  </div>
+  <div class="foot">Issued by Quantum for Humanity &bull; ibm.biz/qiskitfallfest2026</div>
+</div>
+<script>
+(function(){
+  var id = (new URLSearchParams(location.search).get('id') || '').trim();
+  var st = document.getElementById('status'), out = document.getElementById('result');
+  function esc(s){ var d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
+  var rec = null;
+  function hex(buf){ return Array.prototype.map.call(new Uint8Array(buf), function(b){ return ('0'+b.toString(16)).slice(-2); }).join(''); }
+  document.getElementById('pdf').addEventListener('change', function(e){
+    var f = e.target.files[0], res = document.getElementById('fileres'); if (!f || !rec) return;
+    var r = new FileReader();
+    r.onload = function(){
+      crypto.subtle.digest('SHA-256', r.result).then(function(h){
+        if (rec.sha256 && hex(h) === rec.sha256){ res.textContent = 'MATCH - this is the original, unaltered certificate.'; res.className = 'ok'; }
+        else { res.textContent = 'NO MATCH - this file differs from the issued certificate.'; res.className = 'bad'; }
+      });
+    };
+    r.readAsArrayBuffer(f);
+  });
+
+  function fail(msg){ st.textContent = 'Certificate not found'; st.className = 'status bad'; out.innerHTML = '<p>' + esc(msg) + '</p>'; }
+  if (!id) return fail('No certificate ID supplied.');
+  fetch('registry.json', {cache:'no-store'}).then(function(r){ return r.json(); }).then(function(list){
+    var c = list.filter(function(x){ return x.id === id; })[0];
+    if (!c) return fail('ID ' + id + ' is not in the official registry.');
+    rec = c; st.textContent = 'Valid certificate'; st.className = 'status ok';
+    document.getElementById('chk').style.display = c.sha256 ? 'block' : 'none';
+    out.innerHTML = '<div class="name">' + esc(c.name) + '</div><dl>' +
+      '<dt>Certificate</dt><dd>' + esc(c.type) + ' &mdash; ' + esc(c.role) + '</dd>' +
+      '<dt>Certificate ID</dt><dd>' + esc(c.id) + '</dd>' +
+      '<dt>Date of issue</dt><dd>' + esc(c.issued) + '</dd></dl>';
+  }).catch(function(){ fail('Could not load the registry.'); });
+})();
+</script>
+</body>
+</html>
