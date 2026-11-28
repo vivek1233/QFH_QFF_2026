@@ -61,6 +61,7 @@ dd{font-weight:600}
     document.getElementById('chk').style.display = c.sha256 ? 'block' : 'none';
     out.innerHTML = '<div class="name">' + esc(c.name) + '</div><dl>' +
       '<dt>Certificate</dt><dd>' + esc(c.type) + ' &mdash; ' + esc(c.role) + '</dd>' +
+      (c.session ? '<dt>Session</dt><dd>' + esc(c.session) + '</dd>' : '') +
       '<dt>Certificate ID</dt><dd>' + esc(c.id) + '</dd>' +
       '<dt>Date of issue</dt><dd>' + esc(c.issued) + '</dd></dl>';
   }).catch(function(){ fail('Could not load the registry.'); });

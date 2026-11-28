@@ -70,5 +70,212 @@
     "type": "Certificate of Recognition",
     "issued": "27 November 2026",
     "sha256": "ac64654a85a5b1af541a09838b00b6a0724e6d2488723a1732bfb64e10b68a84"
+  },
+  {
+    "id": "QFF26-S-0001",
+    "name": "Santosh Prasad",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Opening Guest Address",
+    "sha256": "a6b48065cf5447cc0ba1c3e8ebf24fbfde181d716a45b923675c094ec13a2890"
+  },
+  {
+    "id": "QFF26-S-0002",
+    "name": "Anuradha A",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Quantum Computing from a Consulting Perspective",
+    "sha256": "ade018c591b91ec5818ef7e240cb4e9695b8d860ad7fc2399a67bd930cf325bf"
+  },
+  {
+    "id": "QFF26-S-0003",
+    "name": "Deepak Gupta",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Opening Session Guest Address",
+    "sha256": "e14dec117a635a560303296a4d4fbee18225418fb1289d955f5f382ecf968693"
+  },
+  {
+    "id": "QFF26-S-0004",
+    "name": "Dr. Subarna Roy",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Opening Keynote: IBM Quantum 2026 and Beyond Roadmap",
+    "sha256": "9771b36f92dcfcf5982a07c7ded211618bdaebc08610969379a83cbab47185ba"
+  },
+  {
+    "id": "QFF26-S-0005",
+    "name": "Puneet Gandhi",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Quantum Computing in Telecom",
+    "sha256": "b9ec0e273bf6988848f5bbfbf26475bdae5f8803b4e405971d92cc9d0e7e8164"
+  },
+  {
+    "id": "QFF26-S-0006",
+    "name": "Sean Wagner",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Sample-based Quantum Diagonalization (SQD)",
+    "sha256": "d6620795ded55111c5ad55b766498ed0e9132a9b2e64e7f7c2c7e797670de06b"
+  },
+  {
+    "id": "QFF26-S-0007",
+    "name": "Jan-Rainer Lahmann",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Latest Updates from the IBM Quantum Developer Conference 2026",
+    "sha256": "e07e03a48d1dbedf78c060c6f39323fab1079f11459f185f77adba5f39037361"
+  },
+  {
+    "id": "QFF26-S-0008",
+    "name": "Satish Chandra",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "QFF 2026 Final Talk & Road Ahead",
+    "sha256": "ce41b9a8a51d46f1a13e70b1ca167f1a7d92d6fc3110693cb60ee2867117364f"
+  },
+  {
+    "id": "QFF26-S-0009",
+    "name": "Sridhar Jonnala",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Welcome Message - Opening Ceremony",
+    "sha256": "b989839938d25ee02d3acc88956ac74276a1d9589d99f63efc4d76b51009c6b6"
+  },
+  {
+    "id": "QFF26-S-0010",
+    "name": "Pradeep Lamba",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Drug Discovery: Quantum Simulation for TB & Malaria",
+    "sha256": "b6885edc71a73fa7dabef448393e89d98a36557cf100a284d715e7ebce34bfa8"
+  },
+  {
+    "id": "QFF26-S-0011",
+    "name": "Yogendra Soni",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Data-Driven PQC Migration Planning with IBM Quantum Safe",
+    "sha256": "7f446f90759567891533090bc8a3dd926aea521ccce9ac52bc44d1c4f858296e"
+  },
+  {
+    "id": "QFF26-S-0012",
+    "name": "Puneet Sharma",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Architectural POV: IBM Quantum Safe Software",
+    "sha256": "eed33a45854e3475c21b0248bb81ad6951987da78b852fdfbc33abcd8b5217ce"
+  },
+  {
+    "id": "QFF26-S-0013",
+    "name": "Bharadwaj Mummaneni",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Quantum Hamiltonian",
+    "sha256": "5307d73c31fc1c4ee95bb70a6e5bd2ed1877802581632aae6fc7dfaf5a872dbf"
+  },
+  {
+    "id": "QFF26-S-0014",
+    "name": "Archit Chadalawada",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Quantum Machine Learning Workshop",
+    "sha256": "e078d10313fa9f092a035d2b37b790af1f98d788cd9b68f864b12ed2e16f503f"
+  },
+  {
+    "id": "QFF26-S-0015",
+    "name": "Vivekanand T Choudhry",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Quantum Application for Humanity",
+    "sha256": "0ce4bde841be28ec809a1edfff1055f6bb28560b48bdc5a5d4106160076abdd1"
+  },
+  {
+    "id": "QFF26-S-0016",
+    "name": "Liher Elgezabal",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Quantum Safe Philosophy & Case Studies Implementation",
+    "sha256": "df1a6c19fafb34563bf4ad7f21f440db349d9810815f1cad141accc39c1de1a4"
+  },
+  {
+    "id": "QFF26-S-0017",
+    "name": "Shruti Kulkarni",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Quantum Safe Fundamentals",
+    "sha256": "fed179b643a6e7e3ae8500a4ba5abdd58d3816404a3c06ec30e7144f10eb35ec"
+  },
+  {
+    "id": "QFF26-S-0018",
+    "name": "Guncha Malik",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Fault-Tolerant Quantum Computing: The Next Decade",
+    "sha256": "0a7f032b76d5ffb7a58d27cfd34075ffb20e2fb7a0a896c45f789b9bc721131e"
+  },
+  {
+    "id": "QFF26-S-0019",
+    "name": "Phalak Bhatnagar",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Open Source Sprint: Contribute to Qiskit",
+    "sha256": "8ee51e8291ddf1a8b83787a7063666e267c1feb37103c7c70e579e0aace3255a"
+  },
+  {
+    "id": "QFF26-S-0020",
+    "name": "Het Patel",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "What is Quantum Computing? & Qiskit Live Lab: Build Your First Quantum Circuit",
+    "sha256": "d2c9719f7f5f164d6334d2c61172d8202e562db5a2f41a5346bdf3f8c5567d04"
+  },
+  {
+    "id": "QFF26-S-0021",
+    "name": "Ravindranath Nemani",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Geometric Quantum Machine Learning",
+    "sha256": "4140cfb0a3971958cf6361ec8a69e9a492bfaa120079922ccdb7fc8e63f4753e"
+  },
+  {
+    "id": "QFF26-S-0022",
+    "name": "Suranjan Nandi",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Quantum Gates & Circuit Composition",
+    "sha256": "3bf5461ae58e62e2eecff884fbc435d1bb1e8b279f30509d41be0cc4fbf7e09a"
+  },
+  {
+    "id": "QFF26-S-0023",
+    "name": "Adam Byrne",
+    "role": "Guest Speaker",
+    "type": "Certificate of Appreciation",
+    "issued": "27 November 2026",
+    "session": "Closing Keynote: The Quantum Decade Ahead",
+    "sha256": "3c08dc8d64f43587606f1ea7d798c7c6101457d555851f1a4960261e83a15db4"
   }
 ]
