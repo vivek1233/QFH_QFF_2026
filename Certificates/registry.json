@@ -277,5 +277,155 @@
     "issued": "27 November 2026",
     "session": "Closing Keynote: The Quantum Decade Ahead",
     "sha256": "3c08dc8d64f43587606f1ea7d798c7c6101457d555851f1a4960261e83a15db4"
+  },
+  {
+    "id": "QFF26-H-0001",
+    "name": "Vinod Kumar Munagala",
+    "role": "Hackathon Winner",
+    "type": "Certificate of Achievement",
+    "issued": "27 November 2026",
+    "team": "VishwaQ",
+    "project": "A Faster Way to Triage Drug Candidates",
+    "sha256": "132dc6b8e77bdc8373978727429f0e048e656f002c94ea3d7f7d3e99a89514c1"
+  },
+  {
+    "id": "QFF26-H-0002",
+    "name": "Lokesh Gonuguntla",
+    "role": "Hackathon Winner",
+    "type": "Certificate of Achievement",
+    "issued": "27 November 2026",
+    "team": "VishwaQ",
+    "project": "A Faster Way to Triage Drug Candidates",
+    "sha256": "d0ddac5235819b1ac0da318cd72e05c341f0fa7fe70276aa6385b4fedd75b175"
+  },
+  {
+    "id": "QFF26-H-0003",
+    "name": "Kuchal Das",
+    "role": "Hackathon Winner",
+    "type": "Certificate of Achievement",
+    "issued": "27 November 2026",
+    "team": "VishwaQ",
+    "project": "A Faster Way to Triage Drug Candidates",
+    "sha256": "c225414f3d7e097e2c80bb748e551dde560edf442e2a94118e09ea9b283ae552"
+  },
+  {
+    "id": "QFF26-H-0004",
+    "name": "Devi T",
+    "role": "Hackathon Winner",
+    "type": "Certificate of Achievement",
+    "issued": "27 November 2026",
+    "team": "VishwaQ",
+    "project": "A Faster Way to Triage Drug Candidates",
+    "sha256": "1cfcab9aaedd8c8331bb00b9088dddcc4a2035af5f4e5469c655dcc517d95985"
+  },
+  {
+    "id": "QFF26-H-0005",
+    "name": "Simple Jain",
+    "role": "Hackathon Winner",
+    "type": "Certificate of Achievement",
+    "issued": "27 November 2026",
+    "team": "VishwaQ",
+    "project": "A Faster Way to Triage Drug Candidates",
+    "sha256": "4787a12218c84557aac79f080237b06ad042f2dd6e82e4c36acb61e1c7b18c1a"
+  },
+  {
+    "id": "QFF26-H-0006",
+    "name": "Vandan Patel",
+    "role": "Hackathon Runner-Up",
+    "type": "Certificate of Achievement",
+    "issued": "27 November 2026",
+    "team": "QUDOKU",
+    "project": "Interactive Quantum Sudoku Learning Platform",
+    "sha256": "2945afc5a03e1b5d1c92bff1ab83d63607cfb3dd439db150383d286976d22def"
+  },
+  {
+    "id": "QFF26-H-0007",
+    "name": "Prabhat Pachpore",
+    "role": "Hackathon Runner-Up",
+    "type": "Certificate of Achievement",
+    "issued": "27 November 2026",
+    "team": "QUDOKU",
+    "project": "Interactive Quantum Sudoku Learning Platform",
+    "sha256": "5b7d7c7fbf57533e7caba10655ec5d26c8e9607024e9027c8af5dac4d765f117"
+  },
+  {
+    "id": "QFF26-H-0008",
+    "name": "Shalini Jain",
+    "role": "Hackathon Runner-Up",
+    "type": "Certificate of Achievement",
+    "issued": "27 November 2026",
+    "team": "QUDOKU",
+    "project": "Interactive Quantum Sudoku Learning Platform",
+    "sha256": "e6d68fc2df2bfd1d9e8b3aaad49be376e71054c41d4f293d822055513b1c16a9"
+  },
+  {
+    "id": "QFF26-H-0009",
+    "name": "Komal Pal",
+    "role": "Hackathon Runner-Up",
+    "type": "Certificate of Achievement",
+    "issued": "27 November 2026",
+    "team": "QUDOKU",
+    "project": "Interactive Quantum Sudoku Learning Platform",
+    "sha256": "5a4bbebf3c849074857627486c2610b0d54ff820bc6a8aea7c8276268e486680"
+  },
+  {
+    "id": "QFF26-H-0010",
+    "name": "Pragya Kumari",
+    "role": "Hackathon Runner-Up",
+    "type": "Certificate of Achievement",
+    "issued": "27 November 2026",
+    "team": "QUDOKU",
+    "project": "Interactive Quantum Sudoku Learning Platform",
+    "sha256": "2eaa7b462ccf4b8529db51b75f9e41e32fadb29999439e66dcc4d3eb0733018d"
+  },
+  {
+    "id": "QFF26-H-0011",
+    "name": "Amit Sharma",
+    "role": "Hackathon Runner-Up",
+    "type": "Certificate of Achievement",
+    "issued": "27 November 2026",
+    "team": "QUDOKU",
+    "project": "Interactive Quantum Sudoku Learning Platform",
+    "sha256": "48efe9593c429ebf18064838218b4e156d4b75ae0d30f66ae9842974939628ea"
+  },
+  {
+    "id": "QFF26-H-0012",
+    "name": "Srinidhi Nunna",
+    "role": "Hackathon 2nd Runner-Up",
+    "type": "Certificate of Achievement",
+    "issued": "27 November 2026",
+    "team": "HighQ",
+    "project": "QShield: Quantum Kernel Learning for Mobile Money Fraud Detection",
+    "sha256": "bb7eee0d2362682cd51238efe6dfe89e44c3c96ce6eba250f017a987072532c7"
+  },
+  {
+    "id": "QFF26-H-0013",
+    "name": "Vrinda Mulagala",
+    "role": "Hackathon 2nd Runner-Up",
+    "type": "Certificate of Achievement",
+    "issued": "27 November 2026",
+    "team": "HighQ",
+    "project": "QShield: Quantum Kernel Learning for Mobile Money Fraud Detection",
+    "sha256": "26f464fd18db783eeaccbcaa473dcc1b79889822d856c238c6daa7422229da59"
+  },
+  {
+    "id": "QFF26-H-0014",
+    "name": "Namitha K",
+    "role": "Hackathon 2nd Runner-Up",
+    "type": "Certificate of Achievement",
+    "issued": "27 November 2026",
+    "team": "HighQ",
+    "project": "QShield: Quantum Kernel Learning for Mobile Money Fraud Detection",
+    "sha256": "9b3dda93b85e538aed65cb5fb550ea2221e96898d7ceb97039b008ecfc3fdd12"
+  },
+  {
+    "id": "QFF26-H-0015",
+    "name": "Thameema A P M",
+    "role": "Hackathon 2nd Runner-Up",
+    "type": "Certificate of Achievement",
+    "issued": "27 November 2026",
+    "team": "HighQ",
+    "project": "QShield: Quantum Kernel Learning for Mobile Money Fraud Detection",
+    "sha256": "e97863b94d3d66c467858d3f5f887f356ffb5708aace38b3dd15d5d398382d87"
   }
 ]

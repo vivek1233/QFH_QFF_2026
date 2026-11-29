@@ -62,6 +62,8 @@ dd{font-weight:600}
     out.innerHTML = '<div class="name">' + esc(c.name) + '</div><dl>' +
       '<dt>Certificate</dt><dd>' + esc(c.type) + ' &mdash; ' + esc(c.role) + '</dd>' +
       (c.session ? '<dt>Session</dt><dd>' + esc(c.session) + '</dd>' : '') +
+      (c.team ? '<dt>Team</dt><dd>' + esc(c.team) + '</dd>' : '') +
+      (c.project ? '<dt>Project</dt><dd>' + esc(c.project) + '</dd>' : '') +
       '<dt>Certificate ID</dt><dd>' + esc(c.id) + '</dd>' +
       '<dt>Date of issue</dt><dd>' + esc(c.issued) + '</dd></dl>';
   }).catch(function(){ fail('Could not load the registry.'); });
